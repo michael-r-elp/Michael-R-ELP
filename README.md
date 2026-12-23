@@ -10,7 +10,7 @@
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#137](https://github.com/BeatTogether/BeatTogether.DedicatedServer/issues/137) in [BeatTogether/BeatTogether.DedicatedServer](https://github.com/BeatTogether/BeatTogether.DedicatedServer)
+1. 🗣 Commented on [#57](https://github.com/Goobwabber/MultiplayerCore/issues/57#issuecomment-7967256322) in [Goobwabber/MultiplayerCore](https://github.com/Goobwabber/MultiplayerCore)
 <!--END_SECTION:activity-->
 
 <h2>🤣 Random Joke for you</h2>
