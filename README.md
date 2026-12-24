@@ -10,7 +10,7 @@
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#69](https://github.com/BeatTogether/BeatTogether.Quest/issues/69) in [BeatTogether/BeatTogether.Quest](https://github.com/BeatTogether/BeatTogether.Quest)
+1. 🎉 Merged PR [#167](https://github.com/BeatTogether/BeatTogether.DedicatedServer/pull/167) in [BeatTogether/BeatTogether.DedicatedServer](https://github.com/BeatTogether/BeatTogether.DedicatedServer)
 <!--END_SECTION:activity-->
 
 <h2>🤣 Random Joke for you</h2>
