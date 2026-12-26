@@ -10,7 +10,7 @@
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#170](https://github.com/BeatTogether/BeatTogether.DedicatedServer/pull/170) in [BeatTogether/BeatTogether.DedicatedServer](https://github.com/BeatTogether/BeatTogether.DedicatedServer)
+1. 🗣 Commented on [#674](https://github.com/EnderdracheLP/Beat-Saber-Uptime/issues/674#issuecomment-8100030823) in [EnderdracheLP/Beat-Saber-Uptime](https://github.com/EnderdracheLP/Beat-Saber-Uptime)
 <!--END_SECTION:activity-->
 
 <h2>🤣 Random Joke for you</h2>
