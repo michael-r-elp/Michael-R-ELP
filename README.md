@@ -10,7 +10,7 @@
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#674](https://github.com/EnderdracheLP/Beat-Saber-Uptime/issues/674#issuecomment-8100030823) in [EnderdracheLP/Beat-Saber-Uptime](https://github.com/EnderdracheLP/Beat-Saber-Uptime)
+1. 🗣 Commented on [#7](https://github.com/BeatTogether/BeatTogether.Status.Api/issues/7#issuecomment-8105494160) in [BeatTogether/BeatTogether.Status.Api](https://github.com/BeatTogether/BeatTogether.Status.Api)
 <!--END_SECTION:activity-->
 
 <h2>🤣 Random Joke for you</h2>
