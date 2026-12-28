@@ -10,7 +10,7 @@
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#16](https://github.com/dreadedlama/QuietSync/issues/16#issuecomment-8117011020) in [dreadedlama/QuietSync](https://github.com/dreadedlama/QuietSync)
+1. 🗣 Commented on [#80](https://github.com/roydejong/BeatSaberServerBrowser/pull/80#issuecomment-8165046761) in [roydejong/BeatSaberServerBrowser](https://github.com/roydejong/BeatSaberServerBrowser)
 <!--END_SECTION:activity-->
 
 <h2>🤣 Random Joke for you</h2>
