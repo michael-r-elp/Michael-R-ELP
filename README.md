@@ -10,7 +10,7 @@
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#44](https://github.com/EnderdracheLP/MultiplayerCore.Quest/issues/44#issuecomment-8262431581) in [EnderdracheLP/MultiplayerCore.Quest](https://github.com/EnderdracheLP/MultiplayerCore.Quest)
+1. 🚀 Published release [Update 1.2.0 (Cross-version multiplayer for 1.40.8 and 1.47.0)](https://github.com/BeatTogether/BeatTogether.UnifiedServer/releases/tag/1.2.0) in [BeatTogether/BeatTogether.UnifiedServer](https://github.com/BeatTogether/BeatTogether.UnifiedServer)
 <!--END_SECTION:activity-->
 
 <h2>🤣 Random Joke for you</h2>
