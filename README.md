@@ -10,7 +10,7 @@
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Update 1.2.0 (Cross-version multiplayer for 1.40.8 and 1.47.0)](https://github.com/BeatTogether/BeatTogether.UnifiedServer/releases/tag/1.2.0) in [BeatTogether/BeatTogether.UnifiedServer](https://github.com/BeatTogether/BeatTogether.UnifiedServer)
+1. 🗣 Commented on [#27](https://github.com/EnderdracheLP/ClockMod/issues/27#issuecomment-8286418787) in [EnderdracheLP/ClockMod](https://github.com/EnderdracheLP/ClockMod)
 <!--END_SECTION:activity-->
 
 <h2>🤣 Random Joke for you</h2>
