@@ -10,7 +10,7 @@
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#27](https://github.com/EnderdracheLP/ClockMod/issues/27#issuecomment-8286418787) in [EnderdracheLP/ClockMod](https://github.com/EnderdracheLP/ClockMod)
+1. 🗣 Commented on [#16](https://github.com/dreadedlama/QuietSync/issues/16#issuecomment-8292787083) in [dreadedlama/QuietSync](https://github.com/dreadedlama/QuietSync)
 <!--END_SECTION:activity-->
 
 <h2>🤣 Random Joke for you</h2>
