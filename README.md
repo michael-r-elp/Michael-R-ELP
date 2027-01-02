@@ -10,7 +10,7 @@
 ### Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#16](https://github.com/dreadedlama/QuietSync/issues/16#issuecomment-8292787083) in [dreadedlama/QuietSync](https://github.com/dreadedlama/QuietSync)
+1. 🎉 Merged PR [#5](https://github.com/RedBrumbler/BeatSaberMultiplayerChat.Quest/pull/5) in [RedBrumbler/BeatSaberMultiplayerChat.Quest](https://github.com/RedBrumbler/BeatSaberMultiplayerChat.Quest)
 <!--END_SECTION:activity-->
 
 <h2>🤣 Random Joke for you</h2>
